@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>برنامج اللقاءات | مدار</title>
+    <link rel="stylesheet" href="base.css" />
+    <link rel="stylesheet" href="css/schedule.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="مدار - الصفحة الرئيسية">
+        <span class="brand-mark">م</span>
+        <span class="brand-copy">
+          <strong>مدار</strong>
+          <small>مساحة لتوسيع مهاراتك</small>
+        </span>
+      </a>
+
+      <nav class="nav" aria-label="التنقل الرئيسي">
+        <a href="index.html">الرئيسية</a>
+        <a href="courses.html">الدورات</a>
+        <a href="course.html">تفاصيل الدورة</a>
+        <a href="schedule.html" aria-current="page">البرنامج</a>
+        <a href="contact.html">تواصل معنا</a>
+      </nav>
+    </header>
+
+    <main class="content schedule-page">
+      <section class="page-intro">
+        <p class="eyebrow">برنامج اللقاءات</p>
+        <h1>خطة أسبوعك، أمامك</h1>
+        <p>تصفح اللقاءات، واقرأ تفاصيل المسار قبل اختيار خطوتك التالية.</p>
+      </section>
+
+      <section class="schedule-layout" aria-label="اللقاءات القادمة والتذكير">
+        <section class="sessions-card card" aria-labelledby="sessions-title">
+          <div
+            class="sessions-scroll"
+            tabindex="0"
+            aria-label="قائمة اللقاءات القابلة للتمرير"
+          >
+            <div class="sessions-heading">
+              <h2 id="sessions-title">اللقاءات القادمة</h2>
+              <span class="sessions-count">6 لقاءات</span>
+            </div>
+            <article class="session-row" id="week-1">
+              <div class="session-time">
+                <span>السبت</span>
+                <strong dir="ltr">10:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">بداية المسار</span>
+                <h3>التعريف وخطتك الأولى</h3>
+                <p>مدخل إلى أدوات العمل وتنظيم الملفات.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+
+            <article class="session-row" id="week-2">
+              <div class="session-time">
+                <span>الاثنين</span>
+                <strong dir="ltr">18:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">تطبيق</span>
+                <h3>هيكل الصفحة</h3>
+                <p>كتابة عناصر HTML وربط المحتوى.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+
+            <article class="session-row" id="week-3">
+              <div class="session-time">
+                <span>الأربعاء</span>
+                <strong dir="ltr">18:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">تطبيق</span>
+                <h3>الألوان والمسافات</h3>
+                <p>تنسيق النصوص والألوان والمسافات باستخدام CSS.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+
+            <article class="session-row" id="week-4">
+              <div class="session-time">
+                <span>السبت</span>
+                <strong dir="ltr">10:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">ورشة</span>
+                <h3>تخطيطات مرنة</h3>
+                <p>تنظيم العناصر وبناء تخطيطات مرنة.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+
+            <article class="session-row" id="week-5">
+              <div class="session-time">
+                <span>الاثنين</span>
+                <strong dir="ltr">18:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">تطبيق</span>
+                <h3>النموذج والتحرير</h3>
+                <p>تطوير الصفحة ومراجعة تجربة التصفح.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+
+            <article class="session-row" id="week-6">
+              <div class="session-time">
+                <span>الأربعاء</span>
+                <strong dir="ltr">18:00</strong>
+              </div>
+              <div class="session-info">
+                <span class="session-status">مراجعة</span>
+                <h3>مراجعة المشروع</h3>
+                <p>مراجعة المشروع والتأكد من جاهزيته.</p>
+                <a href="course.html#syllabus">تفاصيل المسار ←</a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <aside class="reminder-card card">
+          <p class="eyebrow">تذكير بسيط</p>
+          <h2>وقت للتجربة</h2>
+          <p>
+            خصص وقتًا للتطبيق بعد كل لقاء، واكتب الأسئلة التي تريد مناقشتها.
+          </p>
+          <a
+            class="btn btn-primary reminder-download"
+            href="assets/guide.pdf"
+            download
+            >حمّل دليل التحضير</a
+          >
+          <a class="reminder-contact" href="contact.html"
+            >عندك سؤال؟ تواصل معنا</a
+          >
+        </aside>
+      </section>
+
+      <section class="weekly-section" aria-labelledby="weekly-title">
+        <div class="weekly-heading">
+          <h2 id="weekly-title">الأسبوع في نظرة</h2>
+          <p>مرّر داخل الجدول إذا كانت الشاشة ضيقة.</p>
+        </div>
+
+        <div class="weekly-table card">
+          <p class="table-caption">ملخص مواعيد المسار</p>
+          <div
+            class="table-scroll"
+            tabindex="0"
+            aria-label="جدول مواعيد اللقاءات القابل للتمرير أفقيًا"
+          >
+            <table>
+              <thead>
+                <tr>
+                  <th scope="col">اليوم</th>
+                  <th scope="col">الوقت</th>
+                  <th scope="col">اللقاء</th>
+                  <th scope="col">طريقة العمل</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>السبت</td>
+                  <td dir="ltr">10:00</td>
+                  <td>التعريف وخطتك الأولى</td>
+                  <td>بداية المسار</td>
+                </tr>
+                <tr>
+                  <td>الاثنين</td>
+                  <td dir="ltr">18:00</td>
+                  <td>هيكل الصفحة</td>
+                  <td>تطبيق</td>
+                </tr>
+                <tr>
+                  <td>الأربعاء</td>
+                  <td dir="ltr">18:00</td>
+                  <td>الألوان والمسافات</td>
+                  <td>تطبيق</td>
+                </tr>
+                <tr>
+                  <td>السبت</td>
+                  <td dir="ltr">10:00</td>
+                  <td>تخطيطات مرنة</td>
+                  <td>ورشة</td>
+                </tr>
+                <tr>
+                  <td>الاثنين</td>
+                  <td dir="ltr">18:00</td>
+                  <td>النموذج والتحرير</td>
+                  <td>تطبيق</td>
+                </tr>
+                <tr>
+                  <td>الأربعاء</td>
+                  <td dir="ltr">18:00</td>
+                  <td>مراجعة المشروع</td>
+                  <td>مراجعة</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="schedule-cta">
+        <div>
+          <h2>الموعد بداية، والتطبيق يكملها</h2>
+          <p>راجع خطة التعلم وجهّز ملاحظاتك قبل اللقاء.</p>
+        </div>
+        <a class="btn btn-secondary" href="course.html#syllabus">خطة الدورة</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-grid">
+        <div>
+          <h2>مدار</h2>
+          <p>نتعلم بخطوات واضحة، ونحول المعرفة إلى صفحات تستطيع مشاركتها.</p>
+          <p>أكاديمية افتراضية لأغراض التدريب.</p>
+        </div>
+        <div>
+          <h3>اكتشف</h3>
+          <a href="courses.html">كل الدورات</a>
+          <a href="schedule.html">برنامج اللقاءات</a>
+          <a href="course.html#syllabus">خطة التعلم</a>
+        </div>
+        <div>
+          <h3>روابط مفيدة</h3>
+          <a href="assets/guide.pdf" download>تحميل دليل الدورة</a>
+          <a href="contact.html#faq">الأسئلة المتكررة</a>
+          <a href="contact.html">تواصل معنا</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>مدار | مشروع نهائي HTML &amp; CSS</span>
+        <span>من الفكرة إلى صفحة متكاملة</span>
+      </div>
+    </footer>
+
+    <a class="help-link" href="contact.html" aria-label="المساعدة والتواصل"
+      >؟</a
+    >
+  </body>
+</html>
